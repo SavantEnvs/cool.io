@@ -1,0 +1,11 @@
+project: savantenvs/cool.io
+target: fuzz_buffer_io
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_buffer_io/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_buffer_io
+    libfuzzer: true
+    timeout: 5
